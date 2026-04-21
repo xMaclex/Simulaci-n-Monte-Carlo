@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "SIREpidemia/1.0.0": {
+        "runtime": {
+          "SIREpidemia.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SIREpidemia/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

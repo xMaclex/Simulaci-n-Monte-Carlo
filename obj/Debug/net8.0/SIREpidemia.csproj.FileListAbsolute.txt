@@ -1,0 +1,14 @@
+/Users/macle/Desktop/SIREpidemia/obj/Debug/net8.0/SIREpidemia.GeneratedMSBuildEditorConfig.editorconfig
+/Users/macle/Desktop/SIREpidemia/obj/Debug/net8.0/SIREpidemia.AssemblyInfoInputs.cache
+/Users/macle/Desktop/SIREpidemia/obj/Debug/net8.0/SIREpidemia.AssemblyInfo.cs
+/Users/macle/Desktop/SIREpidemia/obj/Debug/net8.0/SIREpidemia.csproj.CoreCompileInputs.cache
+/Users/macle/Desktop/SIREpidemia/bin/Debug/net8.0/SIREpidemia
+/Users/macle/Desktop/SIREpidemia/bin/Debug/net8.0/SIREpidemia.deps.json
+/Users/macle/Desktop/SIREpidemia/bin/Debug/net8.0/SIREpidemia.runtimeconfig.json
+/Users/macle/Desktop/SIREpidemia/bin/Debug/net8.0/SIREpidemia.dll
+/Users/macle/Desktop/SIREpidemia/bin/Debug/net8.0/SIREpidemia.pdb
+/Users/macle/Desktop/SIREpidemia/obj/Debug/net8.0/SIREpidemia.dll
+/Users/macle/Desktop/SIREpidemia/obj/Debug/net8.0/refint/SIREpidemia.dll
+/Users/macle/Desktop/SIREpidemia/obj/Debug/net8.0/SIREpidemia.pdb
+/Users/macle/Desktop/SIREpidemia/obj/Debug/net8.0/SIREpidemia.genruntimeconfig.cache
+/Users/macle/Desktop/SIREpidemia/obj/Debug/net8.0/ref/SIREpidemia.dll
